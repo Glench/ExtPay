@@ -2,6 +2,14 @@ Changelog
 =========
 This changelog includes both changes in the client-side ExtPay.js library as well as the online service.
 
+
+### Changelog December 2026
+* There was an unauthorized email sent to all ExtensionPay developer accounts with the subject "EPRESS" and the subject "hello-from-pentest". The message was sent by a bot testing endpoints. The bot found an administrative endpoint that is used to send an email to all ExtensionPay developers. Unfortunately this endpoint was not password-protected from POST requests. The vulnerability in the endpoint was patched and no ExtensionPay developer or user data was exposed. No action is needed to protect accounts.
+
+### Changelog November 2026 
+* Fixed an issue with Japanese translation of trial page.
+* Disabled Stripe Tax option in the settings page if it is not available in the account's country.
+
 ### ExtPay 3.1.3 November 16 2026
 * Clarified the license to LGPL-3.0.
 
